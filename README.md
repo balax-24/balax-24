@@ -191,7 +191,7 @@ Real-time voting: one vote fans out to every listener in milliseconds through a 
 <img height="170" src="https://github-stats-extended.vercel.app/api?username=balax-24&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=07080a&title_color=8ff0c8&icon_color=8ff0c8&text_color=c9d1d9&rank_icon=github"/>
 <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=balax-24&layout=compact&langs_count=8&hide_border=true&bg_color=07080a&title_color=8ff0c8&text_color=c9d1d9"/>
 
-<img src="https://streak-stats.demolab.com/?user=balax-24&hide_border=true&background=07080a&ring=8ff0c8&fire=8ff0c8&currStreakLabel=8ff0c8&sideLabels=c9d1d9&dates=8b949e&currStreakNum=f4f5f7&sideNums=f4f5f7" width="70%"/>
+<img src="https://streak-stats.demolab.com/?user=balax-24&hide_border=true&background=07080a&ring=8ff0c8&fire=8ff0c8&currStreakLabel=8ff0c8&sideLabels=c9d1d9&dates=8b949e&currStreakNum=f4f5f7&sideNums=f4f5f7&v=2" width="70%"/>
 
 
 <img src="https://github-trophies.vercel.app/?username=balax-24&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7"/>
