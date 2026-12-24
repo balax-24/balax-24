@@ -158,6 +158,23 @@ Real-time voting: one vote fans out to every listener in milliseconds through a 
 
 ---
 
+## 🌍 Open source
+
+Fixes of mine that landed in other people's projects.
+
+| Project | What I fixed |
+|---|---|
+| [watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | Server API keys can no longer be passed, or leaked, on the command line ([#507](https://github.com/guillaumemeyer/watermarks-remover/pull/507)) |
+| [watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | File writes on Windows retry when another process briefly holds the file ([#509](https://github.com/guillaumemeyer/watermarks-remover/pull/509)) |
+| [gbrain](https://github.com/garrytan/gbrain) | Password-protected pages no longer reveal their first heading in the title (shipped in [#14262](https://github.com/garrytan/gbrain/pull/14262)) |
+| [repobrain](https://github.com/study8677/repobrain) | `rb doctor` accepts workspace paths that start with `~` ([#358](https://github.com/study8677/repobrain/pull/358)) |
+| [repobrain](https://github.com/study8677/repobrain) | Benchmarks tell a missing timing apart from a measured zero ([#360](https://github.com/study8677/repobrain/pull/360)) |
+| [ai-status-hub](https://github.com/study8677/ai-status-hub) | Status cards link to the same incident they name ([#36](https://github.com/study8677/ai-status-hub/pull/36)) |
+
+[All my merged pull requests →](https://github.com/search?q=author%3Abalax-24+is%3Apr+is%3Amerged&type=pullrequests)
+
+---
+
 ## 🏆 Milestones
 
 <div align="center">
