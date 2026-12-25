@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07080a,55:0f2a24,100:3fbf8f&height=260&section=header&text=Balaharish%20Saravanan&fontSize=56&fontColor=f4f5f7&fontAlignY=36&desc=AI%20Agents%20%C2%B7%20Security%20%C2%B7%20Autonomous%20Systems&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="header"/>
 
 <a href="https://balaharish.netlify.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=8FF0C8&center=true&vCenter=true&width=820&height=40&lines=I+build+software+that+thinks%2C+verifies+%26+flies.;Verified+AI+coding+agents;Drone+ground+control%3A+ArduPilot+%2B+MAVLink;CTF+platforms%2C+SQL+guardrails%2C+real-time+web;Security-aware+SWE+%C2%B7+Class+of+2028" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=8FF0C8&center=true&vCenter=true&width=820&height=40&lines=I+build+software+that+thinks%2C+verifies+%26+flies.;I+put+AI+coding+agents+on+trial;Open-source+fixes+in+other+people%27s+projects;Drone+ground+control%3A+ArduPilot+%2B+MAVLink;Security-aware+SWE+%C2%B7+Class+of+2028" alt="typing"/>
 </a>
 
 <br/>
@@ -18,6 +18,8 @@
 
 <img src="https://komarev.com/ghpvc/?username=balax-24&style=flat-square&color=8ff0c8&labelColor=07080a&label=profile+views"/>
 <img src="https://img.shields.io/github/followers/balax-24?style=flat-square&color=8ff0c8&labelColor=07080a"/>
+<a href="https://github.com/search?q=author%3Abalax-24+is%3Apr+is%3Amerged+-user%3Abalax-24&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3Abalax-24%20is%3Apr%20is%3Amerged%20-user%3Abalax-24&label=open-source%20PRs%20merged&style=flat-square&color=8ff0c8&labelColor=07080a" alt="open-source pull requests merged"/></a>
+<a href="https://pypi.org/project/buzzard-code/"><img src="https://img.shields.io/pypi/v/buzzard-code?label=buzzard-code&style=flat-square&color=8ff0c8&labelColor=07080a" alt="buzzard-code on PyPI"/></a>
 <img src="https://img.shields.io/badge/graduating-2028-8ff0c8?style=flat-square&labelColor=07080a"/>
 <img src="https://img.shields.io/badge/status-open%20to%20internships-8ff0c8?style=flat-square&labelColor=07080a"/>
 
@@ -37,13 +39,40 @@ const bala = {
                "Software Lead @ Team Ignite Knights 4.0 (SAE AeroTHON)",
                "ex-GenAI Intern @ Sibi's 7Brains"],
   certified:  "RHCSA — 100%",
-  builds:     ["AI agents", "security tooling", "drone ground control", "real-time web"],
+  builds:     ["AI agents", "security tooling", "open-source fixes",
+               "drone ground control", "mobile apps"],
   philosophy: "Models propose, code decides. Verify before you trust.",
   funFact:    "Toad Sage Jiraiya superfan 🐸📜",
 };
 ```
 
-Mostly solo, always shipping complete systems under hackathon deadlines rather than polished slides. Still in college, already built: a terminal coding agent with a fail-closed test gate, the CTF engine behind a 400-player event, a browser ground station for an ArduPilot drone, and a SQL agent that can't drop your tables.
+Mostly solo, and I like finishing things: a judge that makes AI coding agents run each other's tests, the CTF engine behind a 400-player event, a browser ground station for an ArduPilot drone, a tool that tells you if a clay pot can keep insulin cool, and fixes merged into other people's projects.
+
+---
+
+## 🌐 Try them live
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://balax-24.github.io/Buzzard-Code/"><img src="assets/live-buzzard-code.jpg" alt="Buzzard Code website" width="100%"/></a><br/>
+<b><a href="https://balax-24.github.io/Buzzard-Code/">Buzzard Code</a></b><br/>
+<sub>Put coding agents on trial</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://balax-24.github.io/claykeep/"><img src="assets/live-claykeep.jpg" alt="Claykeep website" width="100%"/></a><br/>
+<b><a href="https://balax-24.github.io/claykeep/">Claykeep</a></b><br/>
+<sub>Check a clay pot in your town</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://balax-24.github.io/Internzz_attendance/"><img src="assets/live-smart-attend.jpg" alt="Smart Attend website" width="100%"/></a><br/>
+<b><a href="https://balax-24.github.io/Internzz_attendance/">Smart Attend</a></b><br/>
+<sub>Watch a class mark attendance offline</sub>
+</td>
+</tr>
+</table>
+
+More online: [my portfolio](https://balaharish.netlify.app) · [TechX Madras ’26](https://tech-x-26-main-web.vercel.app)
 
 ---
 
@@ -52,7 +81,7 @@ Mostly solo, always shipping complete systems under hackathon deadlines rather t
 <div align="center">
 
 **Languages**<br/>
-<img src="https://skillicons.dev/icons?i=python,ts,js,go,kotlin,dart,c,cs&theme=dark&perline=8"/>
+<img src="https://skillicons.dev/icons?i=python,ts,js,go,kotlin,swift,dart,java,c,cs&theme=dark&perline=10"/>
 
 **Frameworks**<br/>
 <img src="https://skillicons.dev/icons?i=react,nextjs,fastapi,nodejs,flutter,androidstudio,tailwind,vite&theme=dark&perline=8"/>
@@ -85,53 +114,53 @@ Mostly solo, always shipping complete systems under hackathon deadlines rather t
 <td width="50%" valign="top">
 
 ### 🦅 [Buzzard Code](https://github.com/balax-24/Buzzard-Code)
-Verified terminal AI coding agent. Runs your **real tests** before any task completes and asks before every edit and command. MCP servers, role-limited subagents, VS Code extension.
+**Puts AI coding agents on trial.** Every agent's tests run against every other agent's code, and you see the exact test where they disagree. No model judges. Also a terminal coding agent, an MCP server and a [GitHub Action](https://github.com/marketplace/actions/buzzard-verify).<br/>Try it: `uvx buzzard-code trial --demo` · [Website](https://balax-24.github.io/Buzzard-Code/)
 
-`Python` `TypeScript` `React Ink` `MCP` `Ollama`
+`Python` `MCP` `GitHub Actions` `PyPI`
 
 </td>
 <td width="50%" valign="top">
 
+### 🏺 [Claykeep](https://github.com/balax-24/claykeep)
+**Will a clay pot keep insulin cool enough where you live, this week?** Runs your town's forecast through a physical model of the pot. Works offline, in English, Tamil and Hindi.<br/>[Try it](https://balax-24.github.io/claykeep/) · [Demo](https://youtu.be/QGTJryuiulE)
+
+`TypeScript` `Physics model` `Offline`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🛩️ [AeroTHON GCS](https://github.com/balax-24/aerothon-2026-drone-gcs)
-Browser ground control for an ArduPilot drone on a Raspberry Pi 5 — live MAVLink telemetry, SkyScan mission autonomy and a YOLOv8n detector, validated in Simscape.
+Browser ground control for an ArduPilot drone on a Raspberry Pi 5: live MAVLink telemetry, SkyScan mission autonomy and a YOLOv8n detector, simulated in Simscape.
 
 `Python` `ArduPilot` `MAVLink` `YOLOv8`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🛡️ [TechX CTF Platform](https://github.com/balax-24/techx-ctf)
-High-concurrency Capture The Flag engine for IEEE TechX Madras ’26: SSE leaderboards, per-team Docker challenge isolation, offline-LAN ready.
+Capture The Flag engine for IEEE TechX Madras ’26: live SSE leaderboards, a separate Docker challenge for each team, and ready for an offline LAN.
 
 `TypeScript` `Fastify` `PostgreSQL` `Redis` `Docker`
 
 </td>
-<td width="50%" valign="top">
-
-### 📒 [Ledger](https://github.com/balax-24/ledger-sql-agent)
-Conversational database agent. English or voice → **read-only** SQL behind a SQLGlot AST gate, self-healing queries, charts and ER diagrams.
-
-`FastAPI` `React` `Gemini` `PostgreSQL`
-
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🧑‍🎓 Smart Attend Pro (Internzz)
-Attendance platform for **1,000+ students**: on-device face verification (MobileFaceNet) + BLE proximity + device binding to stop proxy attendance.
+### 🧑‍🎓 [Smart Attend](https://github.com/balax-24/Internzz_attendance)
+College attendance over Bluetooth that works **with or without internet**. The face check stays on the student's phone.<br/>[Website](https://balax-24.github.io/Internzz_attendance/)
 
-`Flutter` `Supabase RLS` `TFLite` `BLE`
+`Flutter` `BLE` `TFLite` `Supabase`
 
 </td>
 <td width="50%" valign="top">
 
-### ⚡ [PulsePoll](https://github.com/balax-24/pulsepoll)
-Real-time voting: one vote fans out to every listener in milliseconds through a Go WebSocket hub backed by Redis.
+### 🚦 [ShipGate](https://github.com/balax-24/shipgate-codegeist-2026)
+Release checks inside Jira: compares the work with its acceptance criteria and linked decisions, scans the diff, and gives a go or no-go. Runs fully on Atlassian Forge.
 
-`Go` `WebSockets` `Redis` `React`
+`JavaScript` `Atlassian Forge` `Rovo` `MCP`
 
 </td>
 </tr>
@@ -143,16 +172,21 @@ Real-time voting: one vote fans out to every listener in milliseconds through a 
 
 | Project | What it is |
 |---|---|
+| [CHRONOS-STEEL](https://github.com/balax-24/chronos-steel-siemens-dataquest-2026) | Warned a steel plant of 33 of 40 power demand peaks on held-out data, against 21 for a simple rule |
+| [Buds3 Pro for iPhone](https://github.com/balax-24/galaxy-buds3pro-ios) | Galaxy Buds3 Pro battery levels, alerts and finder on iPhone; based on [Buds Battery](https://github.com/ZASAonSK/BudsBattery) |
+| [Ledger](https://github.com/balax-24/ledger-sql-agent) | Ask a database in English or by voice; only read-only SQL gets through |
+| [ForgeCode Nexus](https://github.com/balax-24/forgecode-nexus) | Coding agent for VS Code, built on the TrueForge harness |
+| [CallPay](https://github.com/balax-24/Callpay-Paypal) | AI phone agent that takes orders and texts a PayPal link (sandbox only) |
+| [PulsePoll](https://github.com/balax-24/pulsepoll) | Live voting through a Go WebSocket hub backed by Redis |
 | [SilkCheck](https://github.com/balax-24/powerhouse) | On-device 2D FFT weave analysis: handloom vs power-loom silk |
-| [RiskSetu](https://github.com/balax-24/risksetu) | Offline-first PWA for health workers screening NCDs (WHO/ICMR rules) |
-| [RecoverAI](https://github.com/balax-24/recoverai) | Guardrailed failed-payment recovery for Razorpay merchants |
-| [Sentinel Hawk](https://github.com/balax-24/sentinel-hawk-sih) | Single-image 3D reconstruction for rescue drones (SIH) |
-| [StadiumFlow](https://github.com/balax-24/stadium-flow) · [VoteWise](https://github.com/balax-24/votewise) | GenAI PromptWars builds |
-| [TechX Madras ’26 site](https://github.com/balax-24/techx-website) | Official event website |
-| [Edumate](https://github.com/balax-24/edumate_sairam) | Flutter app for the college portal — 1000+ students |
-| [API Sniffer](https://github.com/balax-24/API_Sniffer) | Chrome DevTools API capture panel |
-| [Buzzard Power Suite](https://github.com/balax-24/Buzzard-Power-Suite) | Linux power-management daemon (CPU/PCIe power states) with tray GUI |
-| [SkillRack Companion](https://github.com/balax-24/skillrack-companion) | Competitive-programming tracker with Chrome extension and Android widgets |
+| [RiskSetu](https://github.com/balax-24/risksetu) | Offline-first PWA for health workers screening for chronic diseases |
+| [RecoverAI](https://github.com/balax-24/recoverai) | Failed-payment recovery with guardrails for Razorpay merchants |
+| [Sentinel Hawk](https://github.com/balax-24/sentinel-hawk-sih) | 3D reconstruction from a single image for rescue drones (SIH) |
+| [StadiumFlow](https://github.com/balax-24/stadium-flow) · [VoteWise](https://github.com/balax-24/votewise) · [EventPilot AI](https://github.com/balax-24/eventpilot-ai) | GenAI PromptWars builds |
+| [TechX Madras ’26](https://github.com/balax-24/techx-website) · [Ignite Knights 4.0](https://github.com/balax-24/Ignite-Knights-Portfolio-26) | Event and drone team websites |
+| [Edumate](https://github.com/balax-24/edumate_sairam) | Flutter app for the college portal, for 1,000+ students |
+| [SkillRack Companion](https://github.com/balax-24/skillrack-companion) | Tracks SkillRack points, with cloud sync across devices |
+| [API Sniffer](https://github.com/balax-24/API_Sniffer) · [Buzzard Power Suite](https://github.com/balax-24/Buzzard-Power-Suite) | Chrome DevTools API capture · Linux power manager |
 
 </details>
 
@@ -170,8 +204,11 @@ Fixes of mine that landed in other people's projects.
 | [repobrain](https://github.com/study8677/repobrain) | `rb doctor` accepts workspace paths that start with `~` ([#358](https://github.com/study8677/repobrain/pull/358)) |
 | [repobrain](https://github.com/study8677/repobrain) | Benchmarks tell a missing timing apart from a measured zero ([#360](https://github.com/study8677/repobrain/pull/360)) |
 | [ai-status-hub](https://github.com/study8677/ai-status-hub) | Status cards link to the same incident they name ([#36](https://github.com/study8677/ai-status-hub/pull/36)) |
+| [canary](https://github.com/sandialabs/canary) (Sandia National Laboratories) | Command reference pages no longer print stray `[pad]` markers ([#332](https://github.com/sandialabs/canary/pull/332)) |
 
-[All my merged pull requests →](https://github.com/search?q=author%3Abalax-24+is%3Apr+is%3Amerged&type=pullrequests)
+**Waiting for review:** fixes for [WacOS](https://github.com/renzyxreal/WacOS), [bernstein](https://github.com/sipyourdrink-ltd/bernstein), [harness2](https://github.com/google-research/harness2) (Google Research), [gbrain](https://github.com/garrytan/gbrain) and others.
+
+[Merged →](https://github.com/search?q=author%3Abalax-24+is%3Apr+is%3Amerged+-user%3Abalax-24&type=pullrequests) · [Open →](https://github.com/search?q=author%3Abalax-24+is%3Apr+is%3Aopen+-user%3Abalax-24&type=pullrequests)
 
 ---
 
@@ -189,13 +226,19 @@ Fixes of mine that landed in other people's projects.
 <summary><b>Hackathon log</b></summary>
 <br/>
 
-- **IEEE Global Student Challenge 2026** — federated-learning backdoor attack & defense
-- **SAE AeroTHON 2026** — autonomous drone + browser GCS (Team Ignite Knights 4.0)
+- **GenHacks** — Claykeep, clay-pot cooling for insulin
+- **Atlassian Codegeist 2026** — ShipGate, release checks for Jira
+- **PayPal AI Hackathon 2026** — CallPay, AI phone ordering
+- **Forge-a-thon, Techfest IIT Bombay** — ForgeCode Nexus, coding agent for VS Code
+- **Meta Global AI Developer Hackathon 2026** — Buzzard Code
+- **IEEE Global Student Challenge 2026** — federated-learning backdoor attack and defense
+- **SAE AeroTHON 2026** — autonomous drone and browser GCS (Team Ignite Knights 4.0)
+- **Smart India Hackathon** — Sentinel Hawk, 3D scenes for search and rescue
 - **iQOO Reskill Hackathon 2026** — SilkCheck, on-device Snapdragon AI
-- **MiniAI MedTech Hackathon** (Harvard-judged) — RiskSetu in a ~4–5 hour sprint
-- **HackTronix 2.0** — real-time ball detection + monocular distance/angle estimation
+- **MiniAI MedTech Hackathon** (Harvard-judged) — RiskSetu in a 4–5 hour sprint
+- **HackTronix 2.0** — real-time ball detection with distance and angle from one camera
 - **Sairam Hackathon 2026** — Ledger, natural-language database agent
-- **Google GenAI PromptWars** — StadiumFlow & VoteWise for live physical events
+- **Google GenAI PromptWars** — StadiumFlow, VoteWise and EventPilot AI
 
 </details>
 
@@ -205,13 +248,10 @@ Fixes of mine that landed in other people's projects.
 
 <div align="center">
 
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=balax-24&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=07080a&title_color=8ff0c8&icon_color=8ff0c8&text_color=c9d1d9&rank_icon=github"/>
-<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=balax-24&layout=compact&langs_count=8&hide_border=true&bg_color=07080a&title_color=8ff0c8&text_color=c9d1d9"/>
+<img src="https://streak-stats.demolab.com/?user=balax-24&hide_border=true&background=07080a&ring=8ff0c8&fire=8ff0c8&currStreakLabel=8ff0c8&sideLabels=c9d1d9&dates=8b949e&currStreakNum=f4f5f7&sideNums=f4f5f7&v=3" width="70%" alt="GitHub contribution streak"/>
 
-<img src="https://streak-stats.demolab.com/?user=balax-24&hide_border=true&background=07080a&ring=8ff0c8&fire=8ff0c8&currStreakLabel=8ff0c8&sideLabels=c9d1d9&dates=8b949e&currStreakNum=f4f5f7&sideNums=f4f5f7&v=2" width="70%"/>
-
-
-<img src="https://github-trophies.vercel.app/?username=balax-24&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=balax-24&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=07080a&title_color=8ff0c8&icon_color=8ff0c8&text_color=c9d1d9&rank_icon=github" alt="GitHub stats"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=balax-24&layout=compact&langs_count=8&hide_border=true&bg_color=07080a&title_color=8ff0c8&text_color=c9d1d9" alt="Most used languages"/>
 
 </div>
 
@@ -227,11 +267,11 @@ Fixes of mine that landed in other people's projects.
 ## 🔭 Right now
 
 ```diff
-+ shipping   Buzzard Code — subagents, MCP, VS Code extension
-+ flying     AeroTHON GCS — mission autonomy on Raspberry Pi 5
-+ learning   multi-agent orchestration · edge ML (ONNX / OpenVINO)
-+ training   TryHackMe · OverTheWire · PicoCTF
-! open to    internships · research collabs · hackathon teams
++ shipping      Buzzard Code: agents on trial, for Python, JavaScript, TypeScript and Go
++ testing       Smart Attend 4.3.1 with more phones and longer offline classes
++ contributing  fixes to WacOS, bernstein, harness2 and gbrain
++ next up       Frontier Security Hackathon, January 2027
+! open to       internships · research collabs · hackathon teams
 ```
 
 ---
