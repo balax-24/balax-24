@@ -36,7 +36,7 @@ const bala = {
   college:    "B.E. CSE (3rd year), Sri Sai Ram Institute of Technology — class of 2028",
   goal:       "security-aware software engineer",
   roles:      ["Webmaster @ IEEE Computer Society, SSIT",
-               "Software Lead @ Team Ignite Knights 4.0 (SAE AeroTHON)",
+               "Drone Software & Integration @ Team Ignite Knights (SAE)",
                "ex-GenAI Intern @ Sibi's 7Brains"],
   certified:  "RHCSA — 100%",
   builds:     ["AI agents", "security tooling", "open-source fixes",
@@ -216,9 +216,9 @@ Fixes of mine that landed in other people's projects.
 
 <div align="center">
 
-| 🥇 | 💻 | 🏁 | 🐧 |
-|:---:|:---:|:---:|:---:|
-| **3×**<br/>Hackathon winner | **15,000+**<br/>SkillRack points | **400**<br/>players on my CTF engine | **RHCSA**<br/>certified · 100% |
+| 🥇 | 🚁 | 💻 | 🏁 | 🐧 |
+|:---:|:---:|:---:|:---:|:---:|
+| **3×**<br/>Hackathon winner | **AIR 7**<br/>SAE ADDC 2026 (team) | **15,000+**<br/>SkillRack points | **400**<br/>players on my CTF engine | **RHCSA**<br/>certified · 100% |
 
 </div>
 
@@ -232,7 +232,8 @@ Fixes of mine that landed in other people's projects.
 - **Forge-a-thon, Techfest IIT Bombay** — ForgeCode Nexus, coding agent for VS Code
 - **Meta Global AI Developer Hackathon 2026** — Buzzard Code
 - **IEEE Global Student Challenge 2026** — federated-learning backdoor attack and defense
-- **SAE AeroTHON 2026** — autonomous drone and browser GCS (Team Ignite Knights 4.0)
+- **SAE AeroTHON 2026** — autonomous drone and browser GCS; top 42 of 86 teams, reached Phase 2 (Team Ignite Knights 4.0)
+- **SAE ADDC 2026** — disaster-response delivery drone; All India Rank 7 and Consistent Performer Award (Team Ignite Knights 3.0)
 - **Smart India Hackathon** — Sentinel Hawk, 3D scenes for search and rescue
 - **iQOO Reskill Hackathon 2026** — SilkCheck, on-device Snapdragon AI
 - **MiniAI MedTech Hackathon** (Harvard-judged) — RiskSetu in a 4–5 hour sprint
