@@ -3,13 +3,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07080a,55:0f2a24,100:3fbf8f&height=260&section=header&text=Balaharish%20Saravanan&fontSize=56&fontColor=f4f5f7&fontAlignY=36&desc=AI%20Agents%20%C2%B7%20Security%20%C2%B7%20Autonomous%20Systems&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="header"/>
 
-<a href="https://balaharish.netlify.app">
+<a href="https://balaharish.is-a.dev">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=8FF0C8&center=true&vCenter=true&width=820&height=40&lines=I+build+software+that+thinks%2C+verifies+%26+flies.;I+put+AI+coding+agents+on+trial;Open-source+fixes+in+other+people%27s+projects;Drone+ground+control%3A+ArduPilot+%2B+MAVLink;Security-aware+SWE+%C2%B7+Class+of+2028" alt="typing"/>
 </a>
 
 <br/>
 
-<a href="https://balaharish.netlify.app"><img src="https://img.shields.io/badge/Portfolio-8ff0c8?style=for-the-badge&logo=googlechrome&logoColor=07080a"/></a>
+<a href="https://balaharish.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-8ff0c8?style=for-the-badge&logo=googlechrome&logoColor=07080a"/></a>
 <a href="https://www.linkedin.com/in/balah4rish-saravanan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:balaharish0202@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://leetcode.com/u/balah4rish-saravanan/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
@@ -72,7 +72,7 @@ Mostly solo, and I like finishing things: a judge that makes AI coding agents ru
 </tr>
 </table>
 
-More online: [my portfolio](https://balaharish.netlify.app) · [TechX Madras ’26](https://tech-x-26-main-web.vercel.app)
+More online: [my portfolio](https://balaharish.is-a.dev) · [TechX Madras ’26](https://tech-x-26-main-web.vercel.app)
 
 ---
 
