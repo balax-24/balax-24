@@ -57,7 +57,7 @@ Mostly solo, and I like finishing things: a judge that makes AI coding agents ru
 <td width="33%" align="center" valign="top">
 <a href="https://balax-24.github.io/Buzzard-Code/"><img src="assets/live-buzzard-code.jpg" alt="Buzzard Code website" width="100%"/></a><br/>
 <b><a href="https://balax-24.github.io/Buzzard-Code/">Buzzard Code</a></b><br/>
-<sub>Put coding agents on trial</sub>
+<sub>Agent trials + a security assessment app</sub>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="https://balax-24.github.io/claykeep/"><img src="assets/live-claykeep.jpg" alt="Claykeep website" width="100%"/></a><br/>
@@ -114,7 +114,7 @@ More online: [my portfolio](https://balaharish.is-a.dev) · [TechX Madras ’26]
 <td width="50%" valign="top">
 
 ### 🦅 [Buzzard Code](https://github.com/balax-24/Buzzard-Code)
-**Puts AI coding agents on trial.** Every agent's tests run against every other agent's code, and you see the exact test where they disagree. No model judges. Also a terminal coding agent, an MCP server and a [GitHub Action](https://github.com/marketplace/actions/buzzard-verify).<br/>Try it: `uvx buzzard-code trial --demo` · [Website](https://balax-24.github.io/Buzzard-Code/)
+**Puts AI coding agents on trial.** Every agent's tests run against every other agent's code, and you see the exact test where they disagree. No model judges. **Now Buzzard Go**, a Windows app that also runs scope-gated security assessments and scores each finding with CVSS and OWASP — with any model, local or hosted. Also a terminal coding agent, an MCP server and a [GitHub Action](https://github.com/marketplace/actions/buzzard-verify).<br/>Try it: `uvx buzzard-code trial --demo` · [Website](https://balax-24.github.io/Buzzard-Code/)
 
 `Python` `MCP` `GitHub Actions` `PyPI`
 
@@ -268,7 +268,7 @@ Fixes of mine that landed in other people's projects.
 ## 🔭 Right now
 
 ```diff
-+ shipping      Buzzard Code: agents on trial, for Python, JavaScript, TypeScript and Go
++ shipping      Buzzard Code: agent trials + a security assessment app, any model
 + testing       Smart Attend 4.3.1 with more phones and longer offline classes
 + contributing  fixes to WacOS, bernstein, harness2 and gbrain
 + next up       Frontier Security Hackathon, January 2027
