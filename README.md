@@ -37,6 +37,7 @@ const bala = {
   goal:       "security-aware software engineer",
   roles:      ["Webmaster @ IEEE Computer Society, SSIT",
                "Drone Software & Integration @ Team Ignite Knights (SAE)",
+               "ex-UAV Intern @ Daloft Aerospace",
                "ex-GenAI Intern @ Sibi's 7Brains"],
   certified:  "RHCSA — 100%",
   builds:     ["AI agents", "security tooling", "open-source fixes",
