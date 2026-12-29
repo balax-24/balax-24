@@ -196,8 +196,22 @@ Release checks inside Jira: compares the work with its acceptance criteria and l
 
 Fixes of mine that landed in other people's projects.
 
+**Biggest contribution: [WacOS](https://github.com/renzyxreal/WacOS)**, a Mac-style desktop for Windows written in Rust. 10 merged pull requests, all shipped in [build-74](https://github.com/renzyxreal/WacOS/releases/tag/build-74).
+
+| Area | What I fixed in WacOS |
+|---|---|
+| Freezes | The Shell stopped freezing from re-reading program paths ([#1359](https://github.com/renzyxreal/WacOS/pull/1359)), and a deadlock in the glass effect when switching windows is gone ([#1406](https://github.com/renzyxreal/WacOS/pull/1406)) |
+| Windows | Stage Manager and the screen limits no longer fight windows that can't be moved ([#1368](https://github.com/renzyxreal/WacOS/pull/1368), [#1366](https://github.com/renzyxreal/WacOS/pull/1366)) |
+| Spotlight | Windows shortcuts work while it is open ([#1365](https://github.com/renzyxreal/WacOS/pull/1365)), and the panel stays above the Dock on small screens ([#1405](https://github.com/renzyxreal/WacOS/pull/1405)) |
+| Contacts · Calendar | iCloud, Google and Android contact cards keep their fields ([#1400](https://github.com/renzyxreal/WacOS/pull/1400)), and Outlook events are no longer dropped ([#1401](https://github.com/renzyxreal/WacOS/pull/1401)) |
+| Clock · Weather | An alarm typed as 7:30 pm rings in the evening ([#1402](https://github.com/renzyxreal/WacOS/pull/1402)), and each city shows its own forecast ([#1403](https://github.com/renzyxreal/WacOS/pull/1403)) |
+
+**Other projects**
+
 | Project | What I fixed |
 |---|---|
+| [photocraft](https://github.com/storytold/photocraft) | Scripted Maximum filter radius values stay within the allowed range ([#30988](https://github.com/storytold/photocraft/pull/30988)) |
+| [synthesis-challenge](https://github.com/unitaryfoundation/synthesis-challenge) (Unitary Foundation) | Unknown task ids and malformed gate lists give a clear one-line error instead of a crash ([#286](https://github.com/unitaryfoundation/synthesis-challenge/pull/286)) |
 | [watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | Server API keys can no longer be passed, or leaked, on the command line ([#507](https://github.com/guillaumemeyer/watermarks-remover/pull/507)) |
 | [watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | File writes on Windows retry when another process briefly holds the file ([#509](https://github.com/guillaumemeyer/watermarks-remover/pull/509)) |
 | [gbrain](https://github.com/garrytan/gbrain) | Password-protected pages no longer reveal their first heading in the title (shipped in [#14262](https://github.com/garrytan/gbrain/pull/14262)) |
@@ -206,7 +220,7 @@ Fixes of mine that landed in other people's projects.
 | [ai-status-hub](https://github.com/study8677/ai-status-hub) | Status cards link to the same incident they name ([#36](https://github.com/study8677/ai-status-hub/pull/36)) |
 | [canary](https://github.com/sandialabs/canary) (Sandia National Laboratories) | Command reference pages no longer print stray `[pad]` markers ([#332](https://github.com/sandialabs/canary/pull/332)) |
 
-**Waiting for review:** fixes for [WacOS](https://github.com/renzyxreal/WacOS), [bernstein](https://github.com/sipyourdrink-ltd/bernstein), [harness2](https://github.com/google-research/harness2) (Google Research), [gbrain](https://github.com/garrytan/gbrain) and others.
+**Waiting for review:** fixes for [bernstein](https://github.com/sipyourdrink-ltd/bernstein), [harness2](https://github.com/google-research/harness2) (Google Research), [gbrain](https://github.com/garrytan/gbrain) and others.
 
 [Merged →](https://github.com/search?q=author%3Abalax-24+is%3Apr+is%3Amerged+-user%3Abalax-24&type=pullrequests) · [Open →](https://github.com/search?q=author%3Abalax-24+is%3Apr+is%3Aopen+-user%3Abalax-24&type=pullrequests)
 
@@ -218,7 +232,7 @@ Fixes of mine that landed in other people's projects.
 
 | 🥇 | 🚁 | 💻 | 🏁 | 🐧 |
 |:---:|:---:|:---:|:---:|:---:|
-| **3×**<br/>Hackathon winner | **AIR 7**<br/>SAE ADDC 2026 (team) | **15,000+**<br/>SkillRack points | **400**<br/>players on my CTF engine | **RHCSA**<br/>certified · 100% |
+| **5×**<br/>Hackathon winner | **AIR 7**<br/>SAE ADDC 2026 (team) | **20,000+**<br/>SkillRack points | **400**<br/>players on my CTF engine | **RHCSA**<br/>certified · 100% |
 
 </div>
 
@@ -226,6 +240,7 @@ Fixes of mine that landed in other people's projects.
 <summary><b>Hackathon log</b></summary>
 <br/>
 
+- **PALS T2I, IIT Madras, Chennai**
 - **GenHacks** — Claykeep, clay-pot cooling for insulin
 - **Atlassian Codegeist 2026** — ShipGate, release checks for Jira
 - **PayPal AI Hackathon 2026** — CallPay, AI phone ordering
@@ -242,6 +257,16 @@ Fixes of mine that landed in other people's projects.
 - **Google GenAI PromptWars** — StadiumFlow, VoteWise and EventPilot AI
 
 </details>
+
+---
+
+## 🧩 LeetCode
+
+<div align="center">
+
+<a href="https://leetcode.com/u/balah4rish-saravanan/"><img src="https://leetcard.jacoblin.cool/balah4rish-saravanan?theme=dark&ext=heatmap&border=0&colors=%2307080a,%230f2a24,%23f4f5f7,%23c9d1d9,%238ff0c8" width="60%" alt="LeetCode problems solved and activity over the last year"/></a>
+
+</div>
 
 ---
 
