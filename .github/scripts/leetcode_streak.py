@@ -6,7 +6,11 @@ one submission, which is how LeetCode counts it.
 import json
 import sys
 import urllib.request
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
+
+# Days LeetCode's own streak counter kept although the public calendar has no
+# submission for them. They hold the streak together but are not active days.
+KEPT_DAYS = {date(2026, 11, 7)}
 
 QUERY = """query($u: String!, $y: Int) {
   matchedUser(username: $u) {
@@ -86,7 +90,7 @@ def main(user, output):
     years, days = calendar(user)
     for year in years:
         days |= calendar(user, year)[1]
-    runs = streaks(days)
+    runs = streaks(days | KEPT_DAYS)
     today = datetime.now(timezone.utc).date()
     # Today can still be solved, so a run that ended yesterday is alive.
     current = runs[-1] if today - runs[-1][1] <= timedelta(days=1) else None
