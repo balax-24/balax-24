@@ -266,6 +266,8 @@ Fixes of mine that landed in other people's projects.
 
 <a href="https://leetcode.com/u/balah4rish-saravanan/"><img src="https://leetcard.jacoblin.cool/balah4rish-saravanan?theme=dark&ext=heatmap&border=0&colors=%2307080a,%230f2a24,%23f4f5f7,%23c9d1d9,%238ff0c8" width="60%" alt="LeetCode problems solved and activity over the last year"/></a>
 
+<a href="https://leetcode.com/u/balah4rish-saravanan/"><img src="https://raw.githubusercontent.com/balax-24/balax-24/output/leetcode-streak.svg" width="60%" alt="LeetCode current streak, longest streak and active days"/></a>
+
 </div>
 
 ---

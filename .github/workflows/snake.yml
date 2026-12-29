@@ -15,6 +15,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+
+      # If LeetCode can't be reached, keep the card from the last run.
+      - name: Draw the LeetCode streak card
+        run: |
+          mkdir -p dist
+          python3 .github/scripts/leetcode_streak.py balah4rish-saravanan dist/leetcode-streak.svg \
+            || curl -fsS -o dist/leetcode-streak.svg "https://raw.githubusercontent.com/${{ github.repository }}/output/leetcode-streak.svg" \
+            || echo "::warning::No LeetCode streak card this time"
+
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
